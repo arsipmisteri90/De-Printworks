@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arsipmisteri90.github.io/de-printworks/sitemap.xml
